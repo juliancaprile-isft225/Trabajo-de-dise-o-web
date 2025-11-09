@@ -1,0 +1,28 @@
+  <div class="botonera-wrapper"> <!-- bot wrapper --> 
+
+		<div id="botonera" class="botonera">	<!-- botnera-->
+
+									<div class="home">
+              							<div class="oficial-home" onclick="goTo('#seccion-1')">HOME</div>
+            						</div>
+            						<div class="home">
+              							<div class="oficial-home" onclick="goTo('#seccion-2')">ABOUT</div>
+            						</div>
+            						<div class="home">
+              							<div class="oficial-home" onclick="goTo('#seccion-3')">GALLERY</div>
+            						</div>
+            						<div class="home">
+              							<div class="oficial-home" onclick="goTo('#seccion-4')">CONTACT</div>
+            						</div>
+        </div> <!-- botnera-->
+					
+	</div> <!-- cierre bot wrapper -->
+
+						<div class="btn-brs" onclick="showNav()">
+							<i class="fa-solid fa-bars" style="color: #000000;"></i> 
+						</div>
+
+						<div class="theme-toggle"> <!-- selector -->
+							<input type="checkbox" id="darkSwitch">
+							<label for="darkSwitch" class="slider"></label>
+						</div> <!-- selector -->
